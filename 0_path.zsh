@@ -1,4 +1,4 @@
-export PATH=/usr/local/bin:$PATH
+export PATH="/usr/local/bin:$HOME/.local/bin:$PATH"
 
 # Go
 if [[ $CODESPACES != "true" ]]; then
